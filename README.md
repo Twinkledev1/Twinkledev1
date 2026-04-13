@@ -6,7 +6,7 @@
   
 ### 🎯 Strategic Supply Chain Analyst | Data-Driven Decision Maker | Operational Excellence Leader
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/twinkle-devwanshi/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/tdevwanshi/)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:tdevwanshi96@gmail.com)
 [![Phone](https://img.shields.io/badge/Phone-+1_341_314_8153-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](tel:+13413148153)
 [![Location](https://img.shields.io/badge/Location-California,_USA-FF6B6B?style=for-the-badge&logo=google-maps&logoColor=white)](https://www.google.com/maps/place/California)
